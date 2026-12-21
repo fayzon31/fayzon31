@@ -12,6 +12,21 @@
   <img src="https://img.shields.io/github/followers/fayzon31?style=for-the-badge&color=0d1117&label=Followers" alt="Followers" />
 </p>
 
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Discord%20Bots-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord bots" />
+  <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron" />
+  <img src="https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white" alt="Windows" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/github/last-commit/fayzon31/fayzon31?style=flat-square&color=238636&label=Last%20update" alt="Last update" />
+  <img src="https://img.shields.io/github/commit-activity/m/fayzon31/fayzon31?style=flat-square&color=1f6feb&label=Commits%2Fmonth" alt="Commits per month" />
+  <img src="https://img.shields.io/badge/Status-Available%20to%20collaborate-8957e5?style=flat-square" alt="Status" />
+</p>
+
 </div>
 
 ---
