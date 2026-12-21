@@ -9,7 +9,7 @@
 <p>
   <img src="https://img.shields.io/badge/Focus-Full--Stack-1f6feb?style=for-the-badge" alt="Focus" />
   <img src="https://img.shields.io/badge/Open%20Source-Contributor-8957e5?style=for-the-badge" alt="Open source" />
-  <img src="https://komarev.com/ghpvc/?username=fayzon31&style=for-the-badge&color=0d1117&label=Profile+views" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/fayzon31?style=for-the-badge&color=0d1117&label=Followers" alt="Followers" />
 </p>
 
 </div>
@@ -77,8 +77,6 @@ I build software that solves real problems and stays out of the way: fast, clean
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fayzon31&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com?user=fayzon31&theme=github-dark-blue&hide_border=true&background=0d1117" alt="GitHub streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=fayzon31&bg_color=0d1117&color=58a6ff&line=8957e5&point=ffffff&area=true&area_color=1f6feb&hide_border=true" width="100%" alt="Contribution graph" />
 
 </div>
 
